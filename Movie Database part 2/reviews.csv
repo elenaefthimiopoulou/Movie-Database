@@ -1,0 +1,42 @@
+movie_title,year,genre,username,rating,comment
+The Matrix,1999,Action,john_d,1,Mind-blowing sci-fi classic.
+The Matrix,1999,Action,maria89,3,Excellent effects and story.
+The Matrix,1999,Action,neo_user,5,My favorite movie of all time.
+Mad Max: Fury Road,2015,Action,action_fan,10,Non-stop adrenaline.
+Mad Max: Fury Road,2015,Action,jane_s,8,Great action scenes.
+La La Land,2016,Musical,john_d,7,"Nice music, a bit overrated."
+La La Land,2016,Musical,maria89,9,Beautiful performances!
+The Greatest Showman,2017,Musical,singer22,9,Catchy songs.
+The Greatest Showman,2017,Musical,jane_s,8,Very entertaining.
+The Godfather,1972,Crime,film_buff,10,A masterpiece. No flaws.
+The Godfather,1972,Crime,maria89,9,Classic for a reason.
+The Godfather,1972,Crime,neo_user,8,Slow but very good.
+Pulp Fiction,1994,Crime,film_buff,9,Tarantino magic.
+Pulp Fiction,1994,Crime,moviegeek,9,Iconic scenes.
+Inception,2010,Sci-Fi,john_d,9,Nolan at his best.
+Inception,2010,Sci-Fi,dream_walker,10,Brilliant concept!
+Interstellar,2014,Sci-Fi,space_fan,9,Fantastic visuals.
+Interstellar,2014,Sci-Fi,john_d,8,Long but great.
+Fight Club,1999,Drama,john_d,9,Dark and brilliant.
+Fight Club,1999,Drama,neo_user,6,A cult classic.
+Fight Club,1999,Drama,moviegeek,8,Unique storytelling.
+The Dark Knight,2008,Action,film_buff,10,Best superhero movie ever.
+The Dark Knight,2008,Action,maria89,7,Heath Ledger was amazing.
+The Dark Knight,2008,Action,action_fan,8,Great but a bit long.
+Titanic,1997,Romance,music_lover,10,Heartbreaking love story.
+Titanic,1997,Romance,jane_s,9,Cried like a baby.
+Titanic,1997,Romance,classicfan,7,Too long but touching.
+Whiplash,2014,Drama,singer22,10,Intense and powerful.
+Whiplash,2014,Drama,john_d,9,Great performances.
+Whiplash,2014,Drama,film_buff,8,Uncomfortable but brilliant.
+Avengers: Endgame,2019,Action,neo_user,9,Emotional and epic.
+Avengers: Endgame,2019,Action,action_fan,10,Satisfying conclusion.
+Coco,2017,Animation,music_lover,7,Too emotional.
+Coco,2017,Animation,singer22,9,Great message and music.
+Coco,2017,Animation,maria89,8,Charming and colorful.
+The Social Network,2010,Drama,john_d,8,Interesting story.
+The Social Network,2010,Drama,moviegeek,7,Good but not a favorite.
+Shutter Island,2010,Thriller,neo_user,9,Mind-bending mystery.
+Frozen,2013,Animation,music_lover,9,Great songs.
+Her,2013,Romance,tech_guru,5,Boring.
+Her,2013,Romance,john_d,7,Strange but interesting.
